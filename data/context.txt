@@ -1,0 +1,14 @@
+This system evaluates NIS2 registration and classification rules in five countries:
+Czech Republic, Ireland, Belgium, Hungary, and Denmark.
+
+Czech Republic: Providers of regulated services must register with NÚKIB once sector and impact parameters are met. NÚKIB assigns either a higher-obligations or lower-obligations regime. Significant changes must be reported within 60 days.
+
+Ireland: NIS2 has not yet been fully transposed. Registration is not currently required. Entities will later be classified as Essential or Important.
+
+Belgium: NIS2 entities must register via the Safeonweb@Work portal. Digital sectors register by 18 December 2024, other entities by 18 March 2025. Classification follows Essential and Important entities.
+
+Hungary: Registration is required with SZTFH. Existing entities registered by 30 June 2024; new entities must register within 30 days. Systems are classified as Basic, Significant, or High.
+
+Denmark: Existing entities must register by 1 October 2025; new entities within two weeks. Classification follows VE (Essential) and VI (Important).
+
+

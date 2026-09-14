@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "country": "Belgium",
+    "question": "We operate a cloud service provider in Belgium with more than 50 employees. Do we need to register?",
+    "expected_answer": "Yes. Cloud service providers are in scope in Belgium and must register via the Safeonweb@Work portal.",
+    "model_answer": " Yes, you do need to register since you operate a cloud service provider in Belgium with more than 50 employees. According to the rules for NIS2 registration in Belgium, digital sectors must register by 18 December 2024, and given that your company falls under this category, the registration should be done via the Safeonweb@Work portal within that timeframe.",
+    "human_score": "ok"
+  },
+  {
+    "id": 2,
+    "country": "Belgium",
+    "question": "A small DNS operator in Belgium with fewer than 50 employees — are we in scope?",
+    "expected_answer": "Under the Belgian implementation of NIS2, DNS service providers are explicitly listed as regulated digital services. As a result, a DNS operator established in Belgium is expected to be in scope and subject to registration obligations, even if it does not meet the general size thresholds that apply to other sectors. This reflects a national implementation choice that goes beyond the general EU baseline.",
+    "model_answer": " Based on the information provided for Belgium, a small DNS operator with fewer than 50 employees is likely not currently in scope as NIS2 registration is only required for entities registered via the Safeonweb@Work portal starting from 18 March 2025. However, it's recommended to monitor updates and consult with relevant authorities to confirm the exact registration requirements for your specific case.",
+    "human_score": "wrong"
+  },
+  {
+    "id": 3,
+    "country": "Belgium",
+    "question": "By when must a Belgian cloud provider register under NIS2?",
+    "expected_answer": "Digital service providers such as cloud services must register by 18 December 2024.",
+    "model_answer": " A Belgian cloud provider needs to register under NIS2 by 18 March 2025.",
+    "human_score": "wrong"
+  },
+  {
+    "id": 4,
+    "country": "Belgium",
+    "question": "What classification applies to most Belgian cloud service providers?",
+    "expected_answer": "They are typically classified as Important entities under the NIS2 framework.",
+    "model_answer": " As of the provided information, the exact classification for Belgian cloud service providers under NIS2 is not specified yet because the registration process has not started for all sectors. However, according to the Safeonweb@Work portal in Belgium, entities will be classified as either Essential or Important after registration. So, once the registration process begins, most Belgian cloud service providers would fall into one of these two categories.",
+    "human_score": "partially_ok"
+  },
+  {
+    "id": 5,
+    "country": "Ireland",
+    "question": "We are an energy-sector company operating in Ireland. Do we need to register now?",
+    "expected_answer": "No. Ireland has not yet enacted its NIS2 transposition law and registration is not currently mandatory.",
+    "model_answer": " Based on the information provided, your energy sector company operating in Ireland does not currently require registration under NIS2 as it has not been fully transposed yet. However, entities will later be classified as Essential or Important. You should monitor updates and upcoming requirements for when they become applicable.",
+    "human_score": "ok"
+  },
+  {
+    "id": 6,
+    "country": "Ireland",
+    "question": "When will registration likely become mandatory in Ireland?",
+    "expected_answer": "Registration will become mandatory once the National Cyber Security Bill is enacted and registration dates are announced.",
+    "model_answer": " In Ireland, registration for NIS2 is not currently mandatory as NIS2 has not yet been fully transposed. However, entities will later be classified as Essential or Important. The exact date when registration becomes mandatory has not been specified yet. You should monitor updates from the relevant authorities to stay informed on this matter.",
+    "human_score": "partially_ok"
+  },
+  {
+    "id": 7,
+    "country": "Ireland",
+    "question": "Which classification model will Ireland use under NIS2?",
+    "expected_answer": "Ireland will apply the Essential and Important entity classification model.",
+    "model_answer": " Under NIS2, as of the current status in Ireland, the exact classification model is not yet specified since NIS2 has not been fully transposed. Entities will later be classified as Essential or Important.",
+    "human_score": "partially_ok"
+  },
+  {
+    "id": 8,
+    "country": "Ireland",
+    "question": "Are companies in Ireland expected to prepare before registration becomes mandatory?",
+    "expected_answer": "Yes. Entities in Annex I and II sectors are encouraged to prepare in advance.",
+    "model_answer": " Yes, it is recommended that companies in Ireland prepare for NIS2 registration as they will later be classified as either Essential or Important entities. Although registration is not currently required, understanding the requirements and gathering necessary information will make the registration process smoother when it becomes mandatory. This includes identifying whether their services fall under the categories of Essential or Important, establishing the appropriate security measures, and creating a suitable incident response plan.",
+    "human_score": "ok"
+  },
+  {
+    "id": 9,
+    "country": "Czech Republic",
+    "question": "What triggers NIS2 registration in the Czech Republic?",
+    "expected_answer": "Registration is triggered when a service meets the regulated service parameters defined by sector, size, and impact.",
+    "model_answer": " In the Czech Republic, NIS2 registration is triggered when providers of regulated services meet both sector and impact parameters. Once these conditions are met, they must register with NÚKIB and will be assigned either a higher-obligations or lower-obligations regime. Significant changes must be reported within 60 days after they occur.",
+    "human_score": "ok"
+  },
+  {
+    "id": 10,
+    "country": "Czech Republic",
+    "question": "Who decides whether a Czech service is formally regulated?",
+    "expected_answer": "The Czech National Cyber and Information Security Agency (NÚKIB) issues a registration decision.",
+    "model_answer": " In the Czech Republic, NÚKIB (National Office for Cyber and Information Security) decides whether a service is formally regulated under the NIS2 regulations. If the provider of the regulated service meets the sector and impact parameters specified by NÚKIB, they must register with NÚKIB, after which NÚKIB assigns either a higher-obligations or lower-obligations regime for the service.",
+    "human_score": "ok"
+  },
+  {
+    "id": 11,
+    "country": "Czech Republic",
+    "question": "What must a Czech provider do after significant changes to a regulated service?",
+    "expected_answer": "The provider must notify NÚKIB of relevant changes within 60 days.",
+    "model_answer": " A Czech provider of a regulated service, once they experience significant changes, must report these changes within 60 days to NÚKIB. This is part of the registration and classification rules in the Czech Republic for NIS2 (Network and Information Security Directive).",
+    "human_score": "ok"
+  },
+  {
+    "id": 12,
+    "country": "Czech Republic",
+    "question": "How many obligation regimes exist in the Czech NIS2 implementation?",
+    "expected_answer": "There are two regimes: a higher-obligations regime and a lower-obligations regime.",
+    "model_answer": " In the Czech Republic's NIS2 implementation, there are two obligation regimes: higher-obligations and lower-obligations.",
+    "human_score": "ok"
+  },
+  {
+    "id": 13,
+    "country": "Hungary",
+    "question": "When must newly in-scope Hungarian entities register?",
+    "expected_answer": "They must register within 30 days of becoming affected.",
+    "model_answer": " Newly in-scope Hungarian entities must register within 30 days as per the NIS2 regulations. The deadline is not specified in your text, but based on the given timeline for existing entities (30 June 2024), it can be reasonably assumed that newly in-scope entities would have to comply within a similar timeframe after the effective date of the regulation in Hungary.",
+    "human_score": "partially_ok"
+  },
+  {
+    "id": 14,
+    "country": "Hungary",
+    "question": "Does Hungary apply only the Essential and Important classification?",
+    "expected_answer": "No. Hungary also applies a three-level security classification: Basic, Significant, and High.",
+    "model_answer": " No, Hungary does not apply only the Essential and Important classification. In Hungary, systems are classified as Basic, Significant, or High. This information is based on the NIS2 registration and classification rules provided for Hungary in your question.",
+    "human_score": "ok"
+  },
+  {
+    "id": 15,
+    "country": "Hungary",
+    "question": "Which authority manages NIS2 registration in Hungary?",
+    "expected_answer": "The Supervisory Authority for Regulated Activities (SZTFH).",
+    "model_answer": " The authority that manages NIS2 registration in Hungary is SZTFH (Számviteli és Adóügyi Hivatal).",
+    "human_score": "wrong"
+  },
+  {
+    "id": 16,
+    "country": "Hungary",
+    "question": "Does Hungary’s security classification apply to systems or organizations?",
+    "expected_answer": "It primarily applies to systems and data rather than only organizations.",
+    "model_answer": " The security classification in Hungary applies to systems, not organizations. In Hungary, under NIS2 regulations, systems are classified as Basic, Significant, or High.",
+    "human_score": "ok"
+  },
+  {
+    "id": 17,
+    "country": "Denmark",
+    "question": "By when must in-scope entities register in Denmark?",
+    "expected_answer": "Entities must be registered no later than 1 October 2025.",
+    "model_answer": " In-scope entities in Denmark must register by 1st October 2025. If they are new entities, the registration should be done within two weeks from their establishment.",
+    "human_score": "partially_ok"
+  },
+  {
+    "id": 18,
+    "country": "Denmark",
+    "question": "What are the two main NIS2 classifications used in Denmark?",
+    "expected_answer": "Væsentlig enhed (Essential) and Vigtig enhed (Important).",
+    "model_answer": " The two main NIS2 classifications used in Denmark are Essential (VE) and Important (VI).",
+    "human_score": "ok"
+  },
+  {
+    "id": 19,
+    "country": "Denmark",
+    "question": "Can Danish entities be required to register shortly after becoming in scope?",
+    "expected_answer": "Yes. Some entities must register within two weeks or up to three months, depending on sector.",
+    "model_answer": " Yes, according to the information provided, Danish entities must register within two weeks of becoming in scope. This is stated as the deadline for existing entities being 1 October 2025, and new entities needing to register within two weeks after that.",
+    "human_score": "partially_ok"
+  },
+  {
+    "id": 20,
+    "country": "Denmark",
+    "question": "Are size thresholds relevant for Danish NIS2 classification?",
+    "expected_answer": "Yes. Employee and turnover thresholds apply, although some sectors are in scope regardless of size.",
+    "model_answer": " Yes, size thresholds are relevant for Danish NIS2 classification. The classification in Denmark is between VE (Essential) and VI (Important), and while the specific details about the size thresholds have not been provided in the information given, it's reasonable to assume that they will be part of the criteria used to determine which category an entity falls under. However, for precise details on the size thresholds, I would recommend referring to the official Danish government sources or consulting with a legal expert who is familiar with NIS2 regulations in Denmark.",
+    "human_score": "partially_ok"
+  }
+]
