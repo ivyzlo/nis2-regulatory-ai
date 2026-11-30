@@ -1,0 +1,7 @@
+﻿model,mode,Belgium,Czech Republic,Denmark,Hungary,Ireland
+llama3.1:8b,fixed,3/6 (50%),4/6 (67%),0/5 (0%),2/6 (33%),1/6 (17%)
+llama3.1:8b,retrieval,2/6 (33%),2/6 (33%),1/6 (17%),3/6 (50%),2/6 (33%)
+mistral:latest,fixed,3/6 (50%),0/6 (0%),0/6 (0%),2/6 (33%),2/6 (33%)
+mistral:latest,retrieval,1/6 (17%),0/6 (0%),0/6 (0%),1/6 (17%),1/6 (17%)
+qwen2.5:7b,fixed,2/6 (33%),2/6 (33%),2/6 (33%),3/6 (50%),2/6 (33%)
+qwen2.5:7b,retrieval,1/6 (17%),3/6 (50%),1/6 (17%),4/6 (67%),3/6 (50%)

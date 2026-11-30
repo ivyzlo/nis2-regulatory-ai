@@ -1,0 +1,77 @@
+{
+  "schema_version": 2,
+  "created_at": "2026-11-30T12:45:50.681474+00:00",
+  "phase": "final",
+  "model": "mistral:latest",
+  "mode": "fixed",
+  "repeats": 3,
+  "repeat_ids": [
+    "BE-T2",
+    "IE-T1",
+    "CZ-T2",
+    "HU-T3",
+    "DK-X3",
+    "BE-T1"
+  ],
+  "top_k": 3,
+  "options": {
+    "temperature": 0.0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "num_predict": 768
+  },
+  "timeout": 600,
+  "retries": 1,
+  "max_prompt_chars": 18000,
+  "prompt_version": "evidence-only-v2",
+  "retriever": "bm25-v2-k1-1.5-b-0.75",
+  "model_info": {
+    "name": "mistral:latest",
+    "model": "mistral:latest",
+    "modified_at": "2026-11-12T15:49:40.8399057+01:00",
+    "size": 4372824384,
+    "digest": "6577803aa9a036369e481d648a2baebb381ebc6e897f2bb9a766a2aa7bfbc1cf",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "llama",
+      "families": [
+        "llama"
+      ],
+      "parameter_size": "7.2B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 32768,
+      "embedding_length": 4096,
+      "runner": "ggml"
+    },
+    "capabilities": [
+      "completion",
+      "tools"
+    ]
+  },
+  "ollama_version": {
+    "version": "0.40.18"
+  },
+  "python": "3.11.16 (main, Sep  1 2026, 14:15:24) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "requests_version": "2.34.2",
+  "code_hashes": {
+    "common.py": "3c45c2ace09fc2c95467bf4b8fd5d315a787a038dbaa1f10a1c6c56c1a701816",
+    "retrieval.py": "10647ee1516f3777632bc3a63fb61774b2e8439fda2b69b742602ec4deb18608",
+    "run_eval.py": "51bf677ae48e6051bdbc16eb4a7d647527a54cc018d03be6b24656df44fa31eb"
+  },
+  "input_hashes": {
+    "dataset": "7fddccaac005c8bd270bafd2a345997d06b7db327f8602c7ec1937af0579420e",
+    "evidence": "b68de56f74a7507f0ce7c12c77dcdc2b0b92aa37e179459d5171bf167b1f305a",
+    "context": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "dataset_full_hash": "6fedfa1081a4098038ec4a078bb541e0e66789948406f798f1a52e295e2e7802",
+  "selection": {
+    "country": null,
+    "split": "test",
+    "limit": null
+  },
+  "evidence_condition": "shared-corpus",
+  "repeat_policy": "same seed/settings across repeats; measures operational repeatability",
+  "config_hash": "8c220403e687e975ae1beec4b15b7613e73031dc0299bd2155264b7558f5e936"
+}

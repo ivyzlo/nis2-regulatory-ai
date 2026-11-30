@@ -1,0 +1,38 @@
+Errata to the final dataset (data/final-dataset.json), recorded 2026-11-29
+The reference answers in the dataset are unchanged; the correction below
+was applied only when scoring.
+
+DK-X3 (Danish electricity supplier, 120 employees)
+Original reference answer:
+
+  Important. It has fewer than 250 employees and does not exceed both
+  EUR 50 million turnover and EUR 43 million balance sheet, so it is not
+  essential; with 50 or more employees it is an important entity. It
+  registers under section 10 within 2 weeks.
+
+Corrected reference answer:
+  Neither under the general NIS 2 Act. Electricity undertakings are covered
+  by the Act on strengthened preparedness in the energy sector (Act No. 258
+  of 6 March 2025, section 2(1)(1)), which implements NIS 2 for the energy
+  sector, and section 1(2) of the NIS 2 Act excludes entities covered by
+  that law. Its obligations follow the energy act. The evidence states the
+  exclusion (DK-SCOPE) but does not say that electricity suppliers fall
+  under the energy law, so an evidence-only answer should flag the exclusion
+  as likely to apply.
+
+Reason: the original reference applied the general size rules without
+checking the section 1(2) exclusion recorded in evidence card DK-SCOPE.
+Source checked: https://www.retsinformation.dk/eli/lta/2025/258/pdf
+
+Effect: all 18 DK-X3 answers in the final runs (6 first answers, 12 repeats)
+were scored against the corrected reference. Scored tables:
+analysis/final-scored-v3/.
+
+Final runs repeated on 30 Nov 2026
+The final experiment was run again on 30 Nov 2026 after two changes to the
+evidence data: the representation label of the five Belgian law cards was
+corrected (it still read "review pending" although the cards had been checked
+against the Justel text), and access notes were removed from six cards. Only
+the Belgian label is part of the prompt; questions, code and settings are
+unchanged. The 24 Nov runs, their scores and the earlier tables are kept
+locally in archive/.

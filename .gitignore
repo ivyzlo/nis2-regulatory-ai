@@ -1,0 +1,7 @@
+.venv/
+.vscode/
+.deepeval/
+__pycache__/
+*.pyc
+logs/
+archive/

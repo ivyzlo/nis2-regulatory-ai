@@ -1,0 +1,4 @@
+# Store every file byte for byte, with no line-ending conversion on any system.
+# This keeps the code fingerprints recorded in results/*/config.json valid after cloning
+# and keeps the line endings of start-assistant.sh (LF) and the .cmd/.ps1 files (CRLF) correct.
+* -text

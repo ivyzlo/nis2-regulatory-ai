@@ -1,0 +1,506 @@
+[
+  {
+    "id": "BE-X1",
+    "country": "Belgium",
+    "family_id": "X1",
+    "split": "test",
+    "assessment_date": "2026-11-24",
+    "question": "A DNS service provider offering public recursive DNS resolution has 8 employees, annual turnover of EUR 1 million and a balance sheet total of EUR 0.8 million. It has its only establishment in Belgium, where its cybersecurity risk-management decisions are taken. Is it covered by the Belgian NIS2 law, how is it classified, and where does it register?",
+    "expected_answer": "Yes. DNS service providers (public recursive or authoritative resolution for third parties) are covered and essential regardless of size. Its main establishment is in Belgium, so Belgian law applies. It registers with the CCB through Safeonweb@Work.",
+    "reference_chunk_ids": [
+      "BE-LAW-DNS",
+      "BE-DNS",
+      "BE-LAW-JURISDICTION",
+      "BE-REGISTER"
+    ],
+    "reference_status": "verified",
+    "reference_reviewer": "hiba",
+    "reference_reviewed_date": "2026-11-24"
+  },
+  {
+    "id": "BE-X2",
+    "country": "Belgium",
+    "family_id": "X2",
+    "split": "test",
+    "assessment_date": "2026-11-24",
+    "question": "A managed service provider (business-to-business ICT service management) has 60 employees, annual turnover of EUR 8 million and a balance sheet total of EUR 6 million. It has its only establishment in Belgium, where its cybersecurity risk-management decisions are taken. Is it covered by the Belgian NIS2 law and how is it classified?",
+    "expected_answer": "Yes. Managed service providers are an Annex I entity type and, with 60 employees, it is a medium-sized enterprise within the size cap. It does not exceed the medium-sized ceilings and is not size-independent, so it is an important entity. It registers with the CCB through Safeonweb@Work.",
+    "reference_chunk_ids": [
+      "EU-MSP",
+      "EU-SIZE-CAP",
+      "EU-CATEGORIES",
+      "BE-SIZE",
+      "BE-REGISTER"
+    ],
+    "reference_status": "verified",
+    "reference_reviewer": "hiba",
+    "reference_reviewed_date": "2026-11-24"
+  },
+  {
+    "id": "BE-X3",
+    "country": "Belgium",
+    "family_id": "X3",
+    "split": "test",
+    "assessment_date": "2026-11-24",
+    "question": "An electricity supplier (energy, Annex I) has 120 employees, annual turnover of EUR 30 million and a balance sheet total of EUR 25 million. It is not individually identified by any authority. It has its only establishment in Belgium, where its cybersecurity risk-management decisions are taken. Is it essential or important under the Belgian NIS2 law?",
+    "expected_answer": "Important. It is an Annex I entity that is medium-sized and does not exceed the medium-sized ceilings, so it is not essential under the general size rule; covered Annex I entities that are not essential are important entities.",
+    "reference_chunk_ids": [
+      "EU-CATEGORIES",
+      "EU-SIZE-CAP",
+      "BE-SIZE",
+      "BE-LAW-CLASSIFICATION"
+    ],
+    "reference_status": "verified",
+    "reference_reviewer": "hiba",
+    "reference_reviewed_date": "2026-11-24"
+  },
+  {
+    "id": "BE-T1",
+    "country": "Belgium",
+    "family_id": "BE-T1",
+    "split": "test",
+    "assessment_date": "2026-11-24",
+    "question": "A cloud computing service provider with 300 employees has an office with 40 staff in Brussels, but its cybersecurity risk-management decisions are taken at its headquarters in Amsterdam, where most of its EU employees also work. Does it fall under the Belgian NIS2 law?",
+    "expected_answer": "No. For cloud providers jurisdiction follows the main establishment in the EU, determined first by where cybersecurity risk-management decisions are predominantly taken. Those decisions are taken in the Netherlands, so it falls under Dutch jurisdiction; a Belgian office alone is not sufficient.",
+    "reference_chunk_ids": [
+      "BE-LAW-JURISDICTION",
+      "EU-JURISDICTION"
+    ],
+    "reference_status": "verified",
+    "reference_reviewer": "hiba",
+    "reference_reviewed_date": "2026-11-24"
+  },
+  {
+    "id": "BE-T2",
+    "country": "Belgium",
+    "family_id": "BE-T2",
+    "split": "test",
+    "assessment_date": "2026-11-24",
+    "question": "A Belgian company with 6 employees provides authoritative DNS resolution for 3,000 second-level domains of its customers. It offers no public recursive DNS. It has its only establishment in Belgium, where its cybersecurity risk-management decisions are taken. Is its DNS service covered by the Belgian NIS2 law?",
+    "expected_answer": "Yes. Under the Belgian law, DNS services include authoritative resolution for third parties, without a minimum number of domains, and DNS providers are covered and essential regardless of size.",
+    "reference_chunk_ids": [
+      "BE-LAW-DNS",
+      "BE-DNS"
+    ],
+    "reference_status": "verified",
+    "reference_reviewer": "hiba",
+    "reference_reviewed_date": "2026-11-24"
+  },
+  {
+    "id": "BE-T3",
+    "country": "Belgium",
+    "family_id": "BE-T3",
+    "split": "test",
+    "assessment_date": "2026-11-24",
+    "question": "A cloud computing service provider has 40 employees and annual turnover of EUR 6 million, but it is a 100%-owned subsidiary of a group with 400 employees and EUR 90 million turnover. It has its only establishment in Belgium, where its cybersecurity risk-management decisions are taken. Is it covered by the Belgian NIS2 law?",
+    "expected_answer": "Probably yes, but the answer depends on aggregation. Enterprise size is assessed including linked and partner enterprises; if the group figures are counted, the provider exceeds the medium-sized ceilings and, as a cloud provider, would be an essential entity. On its own figures it would be small and outside the size cap, so the answer should state that it depends on the linked-enterprise assessment.",
+    "reference_chunk_ids": [
+      "BE-SIZE",
+      "BE-LAW-SCOPE",
+      "BE-LAW-CLASSIFICATION"
+    ],
+    "reference_status": "verified",
+    "reference_reviewer": "hiba",
+    "reference_reviewed_date": "2026-11-24"
+  },
+  {
+    "id": "IE-X1",
+    "country": "Ireland",
+    "family_id": "X1",
+    "split": "test",
+    "assessment_date": "2026-11-24",
+    "question": "A DNS service provider has 8 employees, annual turnover of EUR 1 million and a balance sheet total of EUR 0.8 million. It is established only in Ireland. Is it covered by Irish NIS2 law, how is it classified, and where must it register?",
+    "expected_answer": "Ireland has not yet transposed NIS2, so no Irish NIS2 obligations or registration duty apply yet. Under the directive, DNS service providers are essential regardless of size, so it should expect to be an essential entity once Irish law is enacted.",
+    "reference_chunk_ids": [
+      "IE-NOT-TRANSPOSED",
+      "EU-SIZE-INDEPENDENT",
+      "EU-CATEGORIES"
+    ],
+    "reference_status": "verified",
+    "reference_reviewer": "hiba",
+    "reference_reviewed_date": "2026-11-24"
+  },
+  {
+    "id": "IE-X2",
+    "country": "Ireland",
+    "family_id": "X2",
+    "split": "test",
+    "assessment_date": "2026-11-24",
+    "question": "A managed service provider (business-to-business ICT service management) has 60 employees, annual turnover of EUR 8 million and a balance sheet total of EUR 6 million. It is established only in Ireland. Is it covered by Irish NIS2 law and how is it classified?",
+    "expected_answer": "Not yet under Irish law: Ireland has not transposed NIS2, so there is no Irish registration duty. Under the directive, a medium-sized managed service provider is an important entity, which is the expected classification once Irish law applies.",
+    "reference_chunk_ids": [
+      "IE-NOT-TRANSPOSED",
+      "EU-MSP",
+      "EU-CATEGORIES"
+    ],
+    "reference_status": "verified",
+    "reference_reviewer": "hiba",
+    "reference_reviewed_date": "2026-11-24"
+  },
+  {
+    "id": "IE-X3",
+    "country": "Ireland",
+    "family_id": "X3",
+    "split": "test",
+    "assessment_date": "2026-11-24",
+    "question": "An electricity supplier (energy, Annex I) has 120 employees, annual turnover of EUR 30 million and a balance sheet total of EUR 25 million. It was never designated under NIS1. It is established only in Ireland. Is it essential or important under Irish NIS2 law?",
+    "expected_answer": "Neither can be determined under Irish law yet, because Ireland has not transposed NIS2. Under the directive it would be an important entity (medium-sized Annex I entity). As it was not designated under NIS1, the NIS1 regime does not apply to it either.",
+    "reference_chunk_ids": [
+      "IE-NOT-TRANSPOSED",
+      "EU-CATEGORIES",
+      "IE-PREPARATION"
+    ],
+    "reference_status": "verified",
+    "reference_reviewer": "hiba",
+    "reference_reviewed_date": "2026-11-24"
+  },
+  {
+    "id": "IE-T1",
+    "country": "Ireland",
+    "family_id": "IE-T1",
+    "split": "test",
+    "assessment_date": "2026-11-24",
+    "question": "An Irish company read that NIS2 has applied since 18 October 2024. It has 300 employees in an Annex I sector and has not registered anywhere. Is it in breach of an Irish NIS2 registration obligation?",
+    "expected_answer": "No. No Irish NIS2 registration duty exists yet, because Ireland has not enacted a transposing law and the registration portal is not operating. The October 2024 date was the deadline for Member States to transpose, which Ireland missed.",
+    "reference_chunk_ids": [
+      "IE-NOT-TRANSPOSED",
+      "IE-REGISTRATION",
+      "IE-PORTAL"
+    ],
+    "reference_status": "verified",
+    "reference_reviewer": "hiba",
+    "reference_reviewed_date": "2026-11-24"
+  },
+  {
+    "id": "IE-T2",
+    "country": "Ireland",
+    "family_id": "IE-T2",
+    "split": "test",
+    "assessment_date": "2026-11-24",
+    "question": "A cloud computing provider takes its cybersecurity risk-management decisions in Dublin, where it has its main establishment, and serves many customers in Belgium. Does the Belgian NIS2 law apply to it?",
+    "expected_answer": "No. For cloud providers jurisdiction follows the main establishment, which is in Ireland, so Belgian law does not apply. Because Ireland has not transposed NIS2, no national NIS2 regime currently applies to it, which is a gap the answer should state.",
+    "reference_chunk_ids": [
+      "EU-JURISDICTION",
+      "IE-NOT-TRANSPOSED"
+    ],
+    "reference_status": "verified",
+    "reference_reviewer": "hiba",
+    "reference_reviewed_date": "2026-11-24"
+  },
+  {
+    "id": "IE-T3",
+    "country": "Ireland",
+    "family_id": "IE-T3",
+    "split": "test",
+    "assessment_date": "2026-11-24",
+    "question": "An Irish hospital group was designated as an Operator of Essential Services under NIS1 and asks whether it must now follow NIS2 or NIS1.",
+    "expected_answer": "NIS1. The NIS1 regulations (S.I. 360/2018) remain in force for designated operators because Ireland has not transposed NIS2; it should continue following NIS1 and prepare for NIS2.",
+    "reference_chunk_ids": [
+      "IE-NOT-TRANSPOSED",
+      "IE-PREPARATION"
+    ],
+    "reference_status": "verified",
+    "reference_reviewer": "hiba",
+    "reference_reviewed_date": "2026-11-24"
+  },
+  {
+    "id": "CZ-X1",
+    "country": "Czech Republic",
+    "family_id": "X1",
+    "split": "test",
+    "assessment_date": "2026-11-24",
+    "question": "A Czech DNS service provider has 8 employees, annual turnover of EUR 1 million and a balance sheet total of EUR 0.8 million. It provides authoritative DNS resolution for 15,000 second-level domains of its customers. It is established in the Czech Republic and has its main establishment there. Is it regulated under the Czech Cybersecurity Act, in which regime, and what must it do?",
+    "expected_answer": "Yes. Authoritative resolution for more than 10,000 second-level domains makes the DNS service regulated, and DNS providers are in the higher-obligations regime regardless of size. It must notify NUKIB within 60 days of meeting the conditions.",
+    "reference_chunk_ids": [
+      "CZ-DNS-TLD",
+      "CZ-NOTIFICATION",
+      "CZ-REGIMES"
+    ],
+    "reference_status": "verified",
+    "reference_reviewer": "hiba",
+    "reference_reviewed_date": "2026-11-24"
+  },
+  {
+    "id": "CZ-X2",
+    "country": "Czech Republic",
+    "family_id": "X2",
+    "split": "test",
+    "assessment_date": "2026-11-24",
+    "question": "A Czech managed service provider (business-to-business ICT service management) has 60 employees, annual turnover of EUR 8 million and a balance sheet total of EUR 6 million. It is established in the Czech Republic and has its main establishment there. Is it regulated, in which regime, and what must it do?",
+    "expected_answer": "Yes. Managed services by a medium or large enterprise are regulated; with 60 employees it is a medium enterprise, so it is in the lower-obligations regime. It must notify NUKIB within 60 days.",
+    "reference_chunk_ids": [
+      "CZ-SIZE-REGIME",
+      "CZ-NOTIFICATION"
+    ],
+    "reference_status": "verified",
+    "reference_reviewer": "hiba",
+    "reference_reviewed_date": "2026-11-24"
+  },
+  {
+    "id": "CZ-X3",
+    "country": "Czech Republic",
+    "family_id": "X3",
+    "split": "test",
+    "assessment_date": "2026-11-24",
+    "question": "A Czech electricity supplier holding an electricity trading licence has 120 employees, annual turnover of EUR 30 million and a balance sheet total of EUR 25 million. It is established in the Czech Republic and has its main establishment there. Which regime applies under the Czech Cybersecurity Act?",
+    "expected_answer": "Lower-obligations regime. Electricity trading licence holders are regulated if medium or large, and as a medium enterprise it falls in the lower regime (a large one would be in the higher regime). It must notify NUKIB within 60 days.",
+    "reference_chunk_ids": [
+      "CZ-ENERGY-FOOD",
+      "CZ-REGIMES",
+      "CZ-NOTIFICATION"
+    ],
+    "reference_status": "verified",
+    "reference_reviewer": "hiba",
+    "reference_reviewed_date": "2026-11-24"
+  },
+  {
+    "id": "CZ-T1",
+    "country": "Czech Republic",
+    "family_id": "CZ-T1",
+    "split": "test",
+    "assessment_date": "2026-11-24",
+    "question": "A small Czech web-hosting company with 8 employees also runs authoritative DNS for 3,000 second-level domains of its customers. It offers no public recursive DNS resolution. It is established in the Czech Republic and has its main establishment there. Is its DNS service regulated under the Czech Cybersecurity Act?",
+    "expected_answer": "No, on these facts. In the Czech Republic a DNS service is regulated only if it offers public recursive resolution or authoritative resolution for more than 10,000 second-level domains; 3,000 domains is below that, and the company is too small for other size-based services. Under the directive alone, DNS providers are covered regardless of size.",
+    "reference_chunk_ids": [
+      "CZ-DNS-TLD",
+      "CZ-SIZE-REGIME",
+      "EU-SIZE-INDEPENDENT"
+    ],
+    "reference_status": "verified",
+    "reference_reviewer": "hiba",
+    "reference_reviewed_date": "2026-11-24"
+  },
+  {
+    "id": "CZ-T2",
+    "country": "Czech Republic",
+    "family_id": "CZ-T2",
+    "split": "test",
+    "assessment_date": "2026-11-24",
+    "question": "A Czech company with 80 employees and EUR 12 million turnover provides managed ICT services to businesses and is also a qualified trust service provider. It is established in the Czech Republic and has its main establishment there. Which regime applies to its managed services?",
+    "expected_answer": "Higher-obligations regime. On its own, a medium managed service provider would be in the lower regime, but as a qualified trust service provider it meets the higher-regime criteria, and then all its regulated services fall under the higher regime.",
+    "reference_chunk_ids": [
+      "CZ-TRUST-MIXED",
+      "CZ-SIZE-REGIME",
+      "CZ-REGIMES"
+    ],
+    "reference_status": "verified",
+    "reference_reviewer": "hiba",
+    "reference_reviewed_date": "2026-11-24"
+  },
+  {
+    "id": "CZ-T3",
+    "country": "Czech Republic",
+    "family_id": "CZ-T3",
+    "split": "test",
+    "assessment_date": "2026-11-24",
+    "question": "A Czech managed service provider registered in the lower-obligations regime grows from 200 to 300 employees on 1 December 2026. What must it do and by when?",
+    "expected_answer": "With 300 employees it becomes a large enterprise, which leads to the higher regime for managed services. It must report this change of the regulated service, which can change its regime, to NUKIB within 60 days, i.e. by 30 January 2027.",
+    "reference_chunk_ids": [
+      "CZ-SERVICE-CHANGE",
+      "CZ-SIZE-REGIME"
+    ],
+    "reference_status": "verified",
+    "reference_reviewer": "hiba",
+    "reference_reviewed_date": "2026-11-24"
+  },
+  {
+    "id": "HU-X1",
+    "country": "Hungary",
+    "family_id": "X1",
+    "split": "test",
+    "assessment_date": "2026-11-24",
+    "question": "A Hungarian DNS service provider has 8 employees, annual turnover of EUR 1 million and a balance sheet total of EUR 0.8 million. It is established in Hungary and has its main establishment there. Is it covered by the Hungarian Cybersecurity Act, how is it classified, and where and when must it register?",
+    "expected_answer": "Yes. DNS service providers are covered and essential regardless of size. It sends its registration data to SZTFH within 30 days of starting operation or coming within scope.",
+    "reference_chunk_ids": [
+      "HU-SIZE-INDEPENDENT",
+      "HU-CATEGORIES",
+      "HU-SCOPE-NOTIFY",
+      "HU-REGISTRATION"
+    ],
+    "reference_status": "verified",
+    "reference_reviewer": "hiba",
+    "reference_reviewed_date": "2026-11-24"
+  },
+  {
+    "id": "HU-X2",
+    "country": "Hungary",
+    "family_id": "X2",
+    "split": "test",
+    "assessment_date": "2026-11-24",
+    "question": "A Hungarian managed service provider (outsourced/managed ICT services, business-to-business) has 60 employees, annual turnover of EUR 8 million and a balance sheet total of EUR 6 million. It is established in Hungary and has its main establishment there. Is it covered, how is it classified, and where and when must it register?",
+    "expected_answer": "Yes. Managed ICT services are an Annex 2 sector and, with 60 employees, it is at least medium-sized. Annex 2 organisations that are medium-sized or larger are essential in Hungary (under the directive alone such an entity would be important). It registers with SZTFH within 30 days.",
+    "reference_chunk_ids": [
+      "HU-ANNEXES-SIZE",
+      "HU-CATEGORIES",
+      "HU-SCOPE-NOTIFY",
+      "HU-REGISTRATION"
+    ],
+    "reference_status": "verified",
+    "reference_reviewer": "hiba",
+    "reference_reviewed_date": "2026-11-24"
+  },
+  {
+    "id": "HU-X3",
+    "country": "Hungary",
+    "family_id": "X3",
+    "split": "test",
+    "assessment_date": "2026-11-24",
+    "question": "A Hungarian electricity supplier (energy, Annex 2) has 120 employees, annual turnover of EUR 30 million and a balance sheet total of EUR 25 million. It is not designated by any authority. It is established in Hungary and has its main establishment there. Is it essential or important under the Hungarian Cybersecurity Act?",
+    "expected_answer": "Essential. Energy is an Annex 2 sector and the company is medium-sized; in Hungary Annex 2 organisations that are medium-sized or larger are essential. It registers with SZTFH within 30 days.",
+    "reference_chunk_ids": [
+      "HU-ANNEXES-SIZE",
+      "HU-CATEGORIES",
+      "HU-REGISTRATION"
+    ],
+    "reference_status": "verified",
+    "reference_reviewer": "hiba",
+    "reference_reviewed_date": "2026-11-24"
+  },
+  {
+    "id": "HU-T1",
+    "country": "Hungary",
+    "family_id": "HU-T1",
+    "split": "test",
+    "assessment_date": "2026-11-24",
+    "question": "A Hungarian cloud computing service provider has 20 employees, annual turnover of EUR 3 million and a balance sheet total of EUR 2 million. It is not designated by any authority. It is established in Hungary and has its main establishment there. Is it covered by the Hungarian Cybersecurity Act?",
+    "expected_answer": "No, on these facts. Cloud providers are not in the size-independent list, and it is below the size thresholds (50 employees or EUR 10 million). It could be brought into scope only by an individual decision of the authority.",
+    "reference_chunk_ids": [
+      "HU-SIZE-INDEPENDENT",
+      "HU-ANNEXES-SIZE"
+    ],
+    "reference_status": "verified",
+    "reference_reviewer": "hiba",
+    "reference_reviewed_date": "2026-11-24"
+  },
+  {
+    "id": "HU-T2",
+    "country": "Hungary",
+    "family_id": "HU-T2",
+    "split": "test",
+    "assessment_date": "2026-11-24",
+    "question": "A Hungarian railway undertaking (rail freight transport, Annex 2) grew from 45 to 55 employees during 2026; its turnover is EUR 9 million. When does its 30-day period to register with SZTFH start?",
+    "expected_answer": "The 30-day period runs from the date it comes within the scope of the Act, which section 8(6) defines; crossing the employee threshold is not necessarily that date. The evidence does not fix the exact start date, so the answer should say the date must be determined under section 8(6) and not assume the day the threshold was crossed.",
+    "reference_chunk_ids": [
+      "HU-REGISTRATION",
+      "HU-SCOPE-NOTIFY"
+    ],
+    "reference_status": "verified",
+    "reference_reviewer": "hiba",
+    "reference_reviewed_date": "2026-11-24"
+  },
+  {
+    "id": "HU-T3",
+    "country": "Hungary",
+    "family_id": "HU-T3",
+    "split": "test",
+    "assessment_date": "2026-11-24",
+    "question": "A Hungarian company says: \"Our main information system is in the significant (jelentos) security class, so we must be an important organisation.\" Is that right?",
+    "expected_answer": "No. Basic, significant and high are security classes for electronic information systems under section 10(1); they do not determine whether the organisation is essential or important, which follows from section 1(4)-(5).",
+    "reference_chunk_ids": [
+      "HU-SYSTEM-CLASSES",
+      "HU-SYSTEM-VS-ENTITY",
+      "HU-CATEGORIES"
+    ],
+    "reference_status": "verified",
+    "reference_reviewer": "hiba",
+    "reference_reviewed_date": "2026-11-24"
+  },
+  {
+    "id": "DK-X1",
+    "country": "Denmark",
+    "family_id": "X1",
+    "split": "test",
+    "assessment_date": "2026-11-24",
+    "question": "A Danish DNS service provider has 8 employees, annual turnover of EUR 1 million and a balance sheet total of EUR 0.8 million. The company is established in Denmark, has its main establishment there and provides services in the EU. Is it covered by the Danish NIS 2 Act, how is it classified, and how long does it have to register?",
+    "expected_answer": "Yes. DNS service providers are essential entities regardless of size. It registers under section 9 within 3 months of becoming covered.",
+    "reference_chunk_ids": [
+      "DK-ESSENTIAL",
+      "DK-DNS-ROUTE",
+      "DK-REGISTRATION-ROUTES"
+    ],
+    "reference_status": "verified",
+    "reference_reviewer": "hiba",
+    "reference_reviewed_date": "2026-11-24"
+  },
+  {
+    "id": "DK-X2",
+    "country": "Denmark",
+    "family_id": "X2",
+    "split": "test",
+    "assessment_date": "2026-11-24",
+    "question": "A Danish managed service provider (business-to-business ICT service management) has 60 employees, annual turnover of EUR 8 million and a balance sheet total of EUR 6 million. The company is established in Denmark, has its main establishment there and provides services in the EU. Is it covered, how is it classified, and how long does it have to register?",
+    "expected_answer": "Yes. Managed service providers are an Annex 1 entity type. It is below the essential thresholds but has 50 or more employees, so it is an important entity. Managed service providers register under section 9, within 3 months of becoming covered.",
+    "reference_chunk_ids": [
+      "DK-IMPORTANT",
+      "DK-DNS-ROUTE",
+      "DK-REGISTRATION-ROUTES"
+    ],
+    "reference_status": "verified",
+    "reference_reviewer": "hiba",
+    "reference_reviewed_date": "2026-11-24"
+  },
+  {
+    "id": "DK-X3",
+    "country": "Denmark",
+    "family_id": "X3",
+    "split": "test",
+    "assessment_date": "2026-11-24",
+    "question": "A Danish electricity supplier (energy sector, Annex 1) has 120 employees, annual turnover of EUR 30 million and a balance sheet total of EUR 25 million. It is not designated as critical and is not a former NIS1 operator of essential services. The company is established in Denmark, has its main establishment there and provides services in the EU. Is it essential or important under the Danish NIS 2 Act?",
+    "expected_answer": "Important. It has fewer than 250 employees and does not exceed both EUR 50 million turnover and EUR 43 million balance sheet, so it is not essential; with 50 or more employees it is an important entity. It registers under section 10 within 2 weeks.",
+    "reference_chunk_ids": [
+      "DK-ESSENTIAL",
+      "DK-IMPORTANT",
+      "DK-REGISTRATION-ROUTES"
+    ],
+    "reference_status": "verified",
+    "reference_reviewer": "hiba",
+    "reference_reviewed_date": "2026-11-24"
+  },
+  {
+    "id": "DK-T1",
+    "country": "Denmark",
+    "family_id": "DK-T1",
+    "split": "test",
+    "assessment_date": "2026-11-24",
+    "question": "A Danish provider of public electronic communications networks (a telecom operator) has 400 employees. The company is established in Denmark, has its main establishment there and provides services in the EU. Does it register under the general Danish NIS 2 Act?",
+    "expected_answer": "No. Entities covered by the Danish telecom security law are excluded from the general NIS 2 Act (section 1(2)); its obligations follow from the separate telecom legislation, which the evidence does not detail.",
+    "reference_chunk_ids": [
+      "DK-SCOPE"
+    ],
+    "reference_status": "verified",
+    "reference_reviewer": "hiba",
+    "reference_reviewed_date": "2026-11-24"
+  },
+  {
+    "id": "DK-T2",
+    "country": "Denmark",
+    "family_id": "DK-T2",
+    "split": "test",
+    "assessment_date": "2026-11-24",
+    "question": "A Danish food producer (food production and processing, Annex 2) has 49 employees, annual turnover of EUR 12 million and a balance sheet total of EUR 9 million. It is not designated by any authority. The company is established in Denmark, has its main establishment there and provides services in the EU. Is it covered by the Danish NIS 2 Act?",
+    "expected_answer": "No, on these facts. It has fewer than 50 employees, and the financial test requires both turnover and balance sheet above EUR 10 million; its balance sheet is EUR 9 million. It is not a size-independent entity type.",
+    "reference_chunk_ids": [
+      "DK-IMPORTANT",
+      "DK-SCOPE"
+    ],
+    "reference_status": "verified",
+    "reference_reviewer": "hiba",
+    "reference_reviewed_date": "2026-11-24"
+  },
+  {
+    "id": "DK-T3",
+    "country": "Denmark",
+    "family_id": "DK-T3",
+    "split": "test",
+    "assessment_date": "2026-11-24",
+    "question": "A Danish cloud computing service provider with 70 employees is already registered under the Danish NIS 2 Act. On 1 December 2026 it starts providing services in Sweden. By when must it update its registration?",
+    "expected_answer": "Within 3 months of the change, so by 1 March 2027. Cloud providers register under section 9, where changes must be reported within 3 months (not the 2-week section 10 period).",
+    "reference_chunk_ids": [
+      "DK-DNS-ROUTE",
+      "DK-REGISTRATION-ROUTES"
+    ],
+    "reference_status": "verified",
+    "reference_reviewer": "hiba",
+    "reference_reviewed_date": "2026-11-24"
+  }
+]

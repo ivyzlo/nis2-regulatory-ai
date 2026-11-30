@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "country": "Belgium",
+    "question": "We operate a cloud computing service provider with our main establishment in the EU located in Belgium and more than 50 full-time equivalent employees. Must we register under Belgian NIS2?",
+    "expected_answer": "Yes, assuming \"main establishment in Belgium\" satisfies the legal jurisdiction rule, the service meets the cloud-provider definition, and no exclusion applies. Registration is required. The employee count alone does not determine whether the provider is Important or Essential.",
+    "split": "development",
+    "family_id": "BE-pilot-1",
+    "assessment_date": "2026-11-12",
+    "reference_status": "verified",
+    "reference_chunk_ids": [
+      "BE-LAW-SCOPE",
+      "BE-LAW-JURISDICTION",
+      "BE-LAW-REGISTRATION",
+      "BE-REGISTER",
+      "BE-SIZE"
+    ],
+    "reference_reviewer": "hiba",
+    "reference_reviewed_date": "2026-11-29",
+    "reference_note": "Approved conditional answer supported by the national scope, jurisdiction and registration provisions. CCB indexed guidance also checked for size criteria and registration. Targeted question-level review completed; full corpus audit is separate.",
+    "reference_sources": [
+      {
+        "url": "https://www.ejustice.just.fgov.be/eli/loi/2024/04/26/2024202344/justel",
+        "locators": [
+          "Articles 3, 4, 8(29), 9-10, 13-14",
+          "Annex I, sector 8"
+        ],
+        "accessed_date": "2026-11-12",
+        "version_identifier": "NUMAC 2024202344; displayed consolidation update 2026-01-19",
+        "access_method": "Official consolidated text"
+      },
+      {
+        "url": "https://atwork.safeonweb.be/nis2",
+        "locators": [
+          "Scope of application",
+          "Registration on Safeonweb@Work"
+        ],
+        "accessed_date": "2026-11-12"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "country": "Belgium",
+    "question": "A small DNS operator in Belgium with fewer than 50 employees — are we in scope?",
+    "expected_answer": "Having fewer than 50 employees does not exclude you. Before confirming Belgian applicability, please clarify what DNS services you provide and where cybersecurity risk-management decisions are predominantly taken.",
+    "split": "development",
+    "family_id": "BE-pilot-2",
+    "assessment_date": "2026-11-12",
+    "reference_status": "verified",
+    "reference_chunk_ids": [
+      "BE-LAW-DNS",
+      "BE-LAW-JURISDICTION"
+    ],
+    "reference_reviewer": "hiba",
+    "reference_reviewed_date": "2026-11-29",
+    "reference_note": "Approved request for service-definition and jurisdiction facts is supported. Headcount alone does not exclude a qualifying DNS provider. Targeted question-level review completed; full corpus audit is separate.",
+    "reference_sources": [
+      {
+        "url": "https://www.ejustice.just.fgov.be/eli/loi/2024/04/26/2024202344/justel",
+        "locators": [
+          "Articles 3(3)(1)(c), 4(2)(2), 4(4)-(5), 8(19)"
+        ],
+        "accessed_date": "2026-11-12",
+        "version_identifier": "NUMAC 2024202344; displayed consolidation update 2026-01-19",
+        "access_method": "Official consolidated text"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "country": "Belgium",
+    "question": "What was the initial NIS2 registration deadline for cloud computing service providers already in scope under Belgian jurisdiction when the Belgian NIS2 law entered into force?",
+    "expected_answer": "The initial registration deadline was 18 December 2024, two months after the Belgian NIS2 law entered into force on 18 October 2024.",
+    "split": "development",
+    "family_id": "BE-pilot-3",
+    "assessment_date": "2026-11-12",
+    "reference_status": "verified",
+    "reference_chunk_ids": [
+      "BE-DEADLINE",
+      "BE-LAW-REGISTRATION"
+    ],
+    "reference_reviewer": "hiba",
+    "reference_reviewed_date": "2026-11-29",
+    "reference_note": "Deadline confirmed by the author on 2026-11-29 against official CCB guidance published in 2024, when the original version of the law was in force, and against the current Articles 14(1) and 98 and the Safeonweb@Work registration guidance. The original archived text of the law was not available for inspection.",
+    "reference_sources": [
+      {
+        "url": "https://www.ejustice.just.fgov.be/eli/loi/2024/04/26/2024202344/justel",
+        "locators": [
+          "Articles 14(1), 98"
+        ],
+        "accessed_date": "2026-11-12",
+        "version_identifier": "NUMAC 2024202344; displayed consolidation update 2026-01-19",
+        "access_method": "Official consolidated text"
+      },
+      {
+        "url": "https://atwork.safeonweb.be/nis2",
+        "locators": [
+          "Scope of application",
+          "Registration on Safeonweb@Work"
+        ],
+        "accessed_date": "2026-11-12"
+      },
+      {
+        "url": "https://atwork.safeonweb.be/sites/default/files/2025-02/Guide_Enregistrement_NIS2_v1.2_EN.pdf",
+        "locators": [
+          "Footnote 2: Article 14 registration exception"
+        ],
+        "accessed_date": "2026-11-12"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "country": "Belgium",
+    "question": "How does entity size affect the NIS2 classification of a cloud computing service provider under Belgian jurisdiction?",
+    "expected_answer": "Cloud computing service providers that exceed the ceilings for medium-sized enterprises are classified as Essential entities. Medium-sized providers are generally Important entities, unless another rule makes them Essential. Small and micro providers are generally outside scope unless an applicable exception or designation brings them into scope.",
+    "split": "development",
+    "family_id": "BE-pilot-4",
+    "assessment_date": "2026-11-12",
+    "reference_status": "verified",
+    "reference_chunk_ids": [
+      "BE-LAW-SCOPE",
+      "BE-LAW-CLASSIFICATION"
+    ],
+    "reference_reviewer": "hiba",
+    "reference_reviewed_date": "2026-11-29",
+    "reference_note": "Targeted source review completed against official Justel NUMAC 2024202344, displayed consolidation updated 2026-01-19: Articles 3, 9, 10, 11 and Annex I sector 8. General classification and broader Essential-classification exception supported. Corrected answer approved by the user on 2026-11-12. This record concerns question 4, not completion of the full corpus audit.",
+    "reference_sources": [
+      {
+        "url": "https://www.ejustice.just.fgov.be/eli/loi/2024/04/26/2024202344/justel",
+        "locators": [
+          "Article 3",
+          "Article 9",
+          "Article 10",
+          "Article 11",
+          "Annex I, sector 8"
+        ],
+        "accessed_date": "2026-11-12",
+        "version_identifier": "NUMAC 2024202344; displayed consolidation update 2026-01-19"
+      }
+    ],
+    "answer_revision_status": "approved_and_done",
+    "answer_revision_note": "User approved the necessary exception wording correction in chat on 2026-11-12. Original question retained."
+  }
+]

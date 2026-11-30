@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NIS2 applicability check</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>NIS2 applicability check</h1>
+      <p>Answers come only from the evidence cards collected for this thesis.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    {status}
+    <form class="panel" method="post" action="/#result">
+      <label class="label" for="question">Describe the organisation and your question</label>
+      <textarea id="question" name="question" required
+                placeholder="Who you are, where you are established, your size, and what you want to know">{question}</textarea>
+      <div class="examples">Try an example: {examples}</div>
+
+      <div class="options">
+        <fieldset>
+          <legend>Country</legend>
+          <div class="choices">{countries}</div>
+        </fieldset>
+        <fieldset>
+          <legend>Model</legend>
+          <div class="choices">{models}</div>
+        </fieldset>
+        <fieldset>
+          <legend>Evidence for the model</legend>
+          <div class="choices">{modes}</div>
+        </fieldset>
+      </div>
+
+      <div class="submit">
+        <label>
+          <span class="label">Assessment date (optional)</span>
+          <input type="date" name="date" value="{date}">
+        </label>
+        <div>
+          <button id="go" type="submit">Check applicability</button>
+          <p class="hint"> One model takes up to a minute.</p>
+        </div>
+      </div>
+    </form>
+
+    <section id="result">{result}</section>
+  </main>
+
+  <script src="/script.js"></script>
+</body>
+</html>
